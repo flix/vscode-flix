@@ -109,7 +109,7 @@
     "@types/node": "^25.3.0",
     "@types/vscode": "^1.43.0",
     "@typescript-eslint/eslint-plugin": "^8.2.0",
-    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-cli": "^0.0.16",
     "@vscode/test-electron": "^2.3.9",
     "esbuild": "^0.28.1",
     "eslint": "^10.0.2",
